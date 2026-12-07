@@ -1,5 +1,5 @@
-# Kommt ins öffentliche Repo marcello-a/.github → gilt für alle eigenen Repos.
+# Liegt im öffentlichen Repo marcello-a/.github und gilt für alle eigenen Repos.
 # Ein Repo mit eigener .github/FUNDING.yml überschreibt diese Datei.
 
+github: marcello-a
 ko_fi: boneslab
-# github: marcello-a   # einkommentieren, sobald GitHub Sponsors freigeschaltet ist
